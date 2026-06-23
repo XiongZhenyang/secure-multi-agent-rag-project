@@ -1,0 +1,31 @@
+# Python 虚拟环境
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.example
+.env.local
+
+# 向量数据库缓存
+chroma_db/
+faiss_index/
+lance_db/
+*.faiss
+
+# 日志、运行追踪文件
+logs/
+*.log
+*.jsonl
+.ipynb_checkpoints/
+
+# IDE 配置文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 数据集缓存
+data/huggingface/
